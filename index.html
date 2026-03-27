@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Undangan Peringatan Isro' Mi'roj Nabi Muhammad SAW - Pangkelembun, Kalimantan" />
+  <meta property="og:title" content="Undangan Isro' Mi'roj 1447 H" />
+  <meta property="og:description" content="Kami mengundang Bapak/Ibu/Sdr untuk hadir dalam Peringatan Isro' Mi'roj Nabi Muhammad SAW" />
+  <title>Undangan Isro' Mi'roj 1447 H | Pangkelembun</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Scheherazade+New:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== -->
+  <!--   OPENING / COVER     -->
+  <!-- ===================== -->
+  <section id="cover" class="cover-section" aria-label="Halaman Pembuka">
+    <!-- SVG Ornaments -->
+    <div class="cover-ornament top-ornament">
+      <svg viewBox="0 0 400 80" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 Q50,0 100,40 Q150,80 200,40 Q250,0 300,40 Q350,80 400,40" fill="none" stroke="rgba(212,175,55,0.5)" stroke-width="1.5"/>
+        <path d="M0,50 Q50,10 100,50 Q150,90 200,50 Q250,10 300,50 Q350,90 400,50" fill="none" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <!-- Geometric pattern circles -->
+    <div class="geo-circle geo-1"></div>
+    <div class="geo-circle geo-2"></div>
+    <div class="geo-circle geo-3"></div>
+
+    <!-- Stars -->
+    <div class="stars-container" id="stars"></div>
+
+    <!-- Crescent moon -->
+    <div class="crescent-wrap">
+      <svg class="crescent-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="moonGrad" cx="40%" cy="40%">
+            <stop offset="0%" stop-color="#ffe97f"/>
+            <stop offset="100%" stop-color="#d4af37"/>
+          </radialGradient>
+        </defs>
+        <circle cx="50" cy="50" r="40" fill="url(#moonGrad)"/>
+        <circle cx="70" cy="35" r="30" fill="#0d3d2b"/>
+        <circle cx="78" cy="20" r="4" fill="#d4af37" opacity="0.9"/>
+      </svg>
+    </div>
+
+    <!-- Mosque silhouette -->
+    <div class="mosque-silhouette">
+      <svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg">
+        <!-- Main dome -->
+        <ellipse cx="300" cy="100" rx="80" ry="80" fill="rgba(212,175,55,0.15)" stroke="rgba(212,175,55,0.4)" stroke-width="1"/>
+        <rect x="220" y="100" width="160" height="100" fill="rgba(212,175,55,0.12)" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+        <!-- Left minaret -->
+        <rect x="150" y="60" width="25" height="140" fill="rgba(212,175,55,0.12)" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+        <ellipse cx="162" cy="55" rx="15" ry="20" fill="rgba(212,175,55,0.15)" stroke="rgba(212,175,55,0.4)" stroke-width="1"/>
+        <polygon points="162,20 170,55 154,55" fill="rgba(212,175,55,0.5)"/>
+        <!-- Right minaret -->
+        <rect x="425" y="60" width="25" height="140" fill="rgba(212,175,55,0.12)" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+        <ellipse cx="437" cy="55" rx="15" ry="20" fill="rgba(212,175,55,0.15)" stroke="rgba(212,175,55,0.4)" stroke-width="1"/>
+        <polygon points="437,20 445,55 429,55" fill="rgba(212,175,55,0.5)"/>
+        <!-- Inner small domes -->
+        <ellipse cx="250" cy="100" rx="30" ry="30" fill="rgba(212,175,55,0.1)" stroke="rgba(212,175,55,0.25)" stroke-width="1"/>
+        <ellipse cx="350" cy="100" rx="30" ry="30" fill="rgba(212,175,55,0.1)" stroke="rgba(212,175,55,0.25)" stroke-width="1"/>
+        <!-- Arch windows -->
+        <path d="M270,140 Q300,110 330,140 L330,200 L270,200Z" fill="rgba(212,175,55,0.1)" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+        <!-- ground line -->
+        <line x1="0" y1="200" x2="600" y2="200" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <!-- Cover main content -->
+    <div class="cover-content">
+      <p class="cover-bismillah" lang="ar">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
+      <div class="cover-divider"></div>
+      <p class="cover-sub">Mengundang dengan hormat</p>
+      <h1 class="cover-title">Peringatan Isro' Mi'roj</h1>
+      <p class="cover-prophet" lang="ar">نَبِيِّنَا مُحَمَّدٍ ﷺ</p>
+      <p class="cover-year">1447 H / 2026 M</p>
+      <div class="cover-divider"></div>
+      <p class="cover-location">
+        <svg style="width:16px;height:16px;vertical-align:middle;margin-right:6px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        Pangkelembun, Kalimantan
+      </p>
+      <button class="btn-open" id="btn-open" aria-label="Buka undangan">
+        <span>Buka Undangan</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+      </button>
+    </div>
+
+    <div class="cover-ornament bottom-ornament">
+      <svg viewBox="0 0 400 80" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 Q50,80 100,40 Q150,0 200,40 Q250,80 300,40 Q350,0 400,40" fill="none" stroke="rgba(212,175,55,0.5)" stroke-width="1.5"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===================== -->
+  <!--   MAIN CONTENT        -->
+  <!-- ===================== -->
+  <main id="main-content" class="main-content" aria-hidden="true">
+
+    <!-- Audio Player -->
+    <audio id="bg-music" loop preload="none">
+      <!-- Sholawat instrumental / nasheed -->
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Music toggle button (floating) -->
+    <button class="music-btn" id="music-btn" aria-label="Toggle musik">
+      <svg id="music-icon" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+      </svg>
+    </button>
+
+    <!-- ===================== -->
+    <!--   HERO / BISMILLAH    -->
+    <!-- ===================== -->
+    <section class="hero-section" id="section-hero">
+      <div class="hero-geo-pattern"></div>
+      <div class="container">
+        <div class="reveal-elem" data-delay="0">
+          <p class="arabic-big" lang="ar">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+        </div>
+        <div class="reveal-elem" data-delay="0.15">
+          <div class="section-divider-ornament">
+            <span></span><svg viewBox="0 0 30 30" fill="none"><polygon points="15,2 28,28 2,28" stroke="#d4af37" stroke-width="1.5"/><circle cx="15" cy="15" r="5" stroke="#d4af37" stroke-width="1"/></svg><span></span>
+          </div>
+        </div>
+        <div class="reveal-elem" data-delay="0.25">
+          <h2 class="section-arabic" lang="ar">وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ</h2>
+          <p class="quran-ref">QS. Al-Anbiya: 107</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== -->
+    <!--   EVENT INFO          -->
+    <!-- ===================== -->
+    <section class="info-section" id="section-info">
+      <div class="container">
+        <div class="reveal-elem">
+          <span class="badge-label">Undangan Resmi</span>
+          <h2 class="section-title">Informasi Acara</h2>
+          <div class="section-divider-ornament">
+            <span></span><svg viewBox="0 0 30 30" fill="none"><polygon points="15,2 28,28 2,28" stroke="#d4af37" stroke-width="1.5"/><circle cx="15" cy="15" r="5" stroke="#d4af37" stroke-width="1"/></svg><span></span>
+          </div>
+        </div>
+
+        <div class="info-card reveal-elem" data-delay="0.1">
+          <div class="info-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="info-text">
+            <h3>Nama Acara</h3>
+            <p>Peringatan Isro' Mi'roj Nabi Muhammad SAW</p>
+          </div>
+        </div>
+
+        <div class="info-card reveal-elem" data-delay="0.2">
+          <div class="info-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <div class="info-text">
+            <h3>Hari & Tanggal</h3>
+            <p>Ahad, 27 Rajab 1447 H</p>
+            <p class="info-sub">27 Januari 2026 M</p>
+          </div>
+        </div>
+
+        <div class="info-card reveal-elem" data-delay="0.3">
+          <div class="info-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="info-text">
+            <h3>Waktu</h3>
+            <p>Pukul 08.00 WITA</p>
+            <p class="info-sub">Hingga selesai</p>
+          </div>
+        </div>
+
+        <div class="info-card reveal-elem" data-delay="0.4">
+          <div class="info-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <div class="info-text">
+            <h3>Lokasi</h3>
+            <p>Majelis Ta'lim Al-Muhajirin</p>
+            <p class="info-sub">Desa Pangkelembun, Kabupaten Tabalong<br/>Kalimantan Selatan</p>
+          </div>
+        </div>
+
+        <div class="theme-box reveal-elem" data-delay="0.5">
+          <p class="theme-label">Tema Acara</p>
+          <h3 class="theme-title">"Dengan Isro' Mi'roj, Teguhkan Iman dan Perkuat Ukhuwah Islamiyah"</h3>
+        </div>
+
+        <div class="description-box reveal-elem" data-delay="0.6">
+          <p>
+            Dalam rangka memperingati peristiwa agung Isro' Mi'roj Nabi Muhammad SAW, 
+            Panitia Peringatan Hari Besar Islam (PHBI) Desa Pangkelembun dengan penuh kerendahan hati 
+            mengundang Bapak/Ibu/Sdr untuk hadir dan bersama-sama mengambil hikmah dari 
+            perjalanan suci Rasulullah ﷺ yang telah menghadirkan perintah shalat lima waktu bagi umat Islam.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== -->
+    <!--   COUNTDOWN           -->
+    <!-- ===================== -->
+    <section class="countdown-section" id="section-countdown">
+      <div class="countdown-bg-pattern"></div>
+      <div class="container">
+        <div class="reveal-elem">
+          <span class="badge-label badge-light">Hitung Mundur</span>
+          <h2 class="section-title light">Menuju Hari Pelaksanaan</h2>
+          <div class="section-divider-ornament light">
+            <span></span><svg viewBox="0 0 30 30" fill="none"><polygon points="15,2 28,28 2,28" stroke="rgba(212,175,55,0.8)" stroke-width="1.5"/><circle cx="15" cy="15" r="5" stroke="rgba(212,175,55,0.8)" stroke-width="1"/></svg><span></span>
+          </div>
+        </div>
+        <div class="countdown-wrap reveal-elem" data-delay="0.2">
+          <div class="countdown-item">
+            <div class="countdown-num" id="cd-hari">00</div>
+            <div class="countdown-label">Hari</div>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-item">
+            <div class="countdown-num" id="cd-jam">00</div>
+            <div class="countdown-label">Jam</div>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-item">
+            <div class="countdown-num" id="cd-menit">00</div>
+            <div class="countdown-label">Menit</div>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-item">
+            <div class="countdown-num" id="cd-detik">00</div>
+            <div class="countdown-label">Detik</div>
+          </div>
+        </div>
+        <p class="countdown-date-label reveal-elem" data-delay="0.3">Ahad, 27 Januari 2026 • Pukul 08.00 WITA</p>
+      </div>
+    </section>
+
+    <!-- ===================== -->
+    <!--   SCHEDULE            -->
+    <!-- ===================== -->
+    <section class="schedule-section" id="section-schedule">
+      <div class="container">
+        <div class="reveal-elem">
+          <span class="badge-label">Susunan Acara</span>
+          <h2 class="section-title">Detail Kegiatan</h2>
+          <div class="section-divider-ornament">
+            <span></span><svg viewBox="0 0 30 30" fill="none"><polygon points="15,2 28,28 2,28" stroke="#d4af37" stroke-width="1.5"/><circle cx="15" cy="15" r="5" stroke="#d4af37" stroke-width="1"/></svg><span></span>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal-elem" data-delay="0">
+            <div class="timeline-time">08.00</div>
+            <div class="timeline-dot">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+            </div>
+            <div class="timeline-content">
+              <h4>Pembukaan</h4>
+              <p>Pembukaan acara oleh MC dan sambutan Kepala Desa Pangkelembun</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-elem" data-delay="0.1">
+            <div class="timeline-time">08.30</div>
+            <div class="timeline-dot">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
+            </div>
+            <div class="timeline-content">
+              <h4>Pembacaan Ayat Suci Al-Qur'an</h4>
+              <p>Tilawah Al-Qur'an oleh Qori' terbaik pilihan panitia</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-elem" data-delay="0.2">
+            <div class="timeline-time">09.00</div>
+            <div class="timeline-dot">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>
+            </div>
+            <div class="timeline-content">
+              <h4>Sambutan & Pembacaan Laporan Panitia</h4>
+              <p>Laporan pelaksanaan kegiatan oleh Ketua Panitia PHBI Pangkelembun</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-elem" data-delay="0.3">
+            <div class="timeline-time">09.30</div>
+            <div class="timeline-dot">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+            </div>
+            <div class="timeline-content">
+              <h4>Ceramah Agama</h4>
+              <p>Tausiyah Isro' Mi'roj oleh Ustadz H. Ahmad Fauzi, Lc., MA dari Tabalong</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-elem" data-delay="0.4">
+            <div class="timeline-time">11.00</div>
+            <div class="timeline-dot">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/></svg>
+            </div>
+            <div class="timeline-content">
+              <h4>Sesi Tanya Jawab</h4>
+              <p>Diskusi interaktif seputar hikmah Isro' Mi'roj bersama penceramah</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-elem" data-delay="0.5">
+            <div class="timeline-time">11.30</div>
+            <div class="timeline-dot">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 12c1.38 0 2.49-1.12 2.49-2.5S17.88 7 16.5 7C15.12 7 14 8.12 14 9.5S15.12 12 16.5 12zM9 11c1.66 0 2.99-1.34 2.99-3S10.66 5 9 5C7.34 5 6 6.34 6 8s1.34 3 3 3zm7.5 3c-1.83 0-5.5.92-5.5 2.75V19h11v-2.25c0-1.83-3.67-2.75-5.5-2.75zM9 13c-2.33 0-7 1.17-7 3.5V19h7v-2.25c0-.85.33-2.34 2.37-3.47C10.5 13.1 9.66 13 9 13z"/></svg>
+            </div>
+            <div class="timeline-content">
+              <h4>Doa Bersama & Penutup</h4>
+              <p>Doa bersama dipimpin oleh Imam Masjid, diakhiri dengan salam dan ramah tamah</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== -->
+    <!--   MAP SECTION         -->
+    <!-- ===================== -->
+    <section class="map-section" id="section-map">
+      <div class="container">
+        <div class="reveal-elem">
+          <span class="badge-label">Petunjuk Arah</span>
+          <h2 class="section-title">Lokasi Acara</h2>
+          <div class="section-divider-ornament">
+            <span></span><svg viewBox="0 0 30 30" fill="none"><polygon points="15,2 28,28 2,28" stroke="#d4af37" stroke-width="1.5"/><circle cx="15" cy="15" r="5" stroke="#d4af37" stroke-width="1"/></svg><span></span>
+          </div>
+        </div>
+        <div class="map-card reveal-elem" data-delay="0.1">
+          <div class="map-info-bar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <span>Majelis Ta'lim Al-Muhajirin, Desa Pangkelembun, Tabalong, Kalimantan Selatan</span>
+          </div>
+          <div class="map-embed">
+            <!-- Embed Google Maps - Pangkelembun, Tabalong, Kalimantan Selatan -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63869.95714395424!2d115.41588!3d-2.24808!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2de47b2c9e7fc0d3%3A0xc2a374c9e7e9bbf3!2sTabalong%2C%20Kalimantan%20Selatan!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+              width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Peta Lokasi Pangkelembun">
+            </iframe>
+          </div>
+          <a class="btn-maps" href="https://maps.google.com/?q=Pangkelembun,Tabalong,Kalimantan+Selatan" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            Buka di Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== -->
+    <!--   GUESTBOOK           -->
+    <!-- ===================== -->
+    <section class="guestbook-section" id="section-guestbook">
+      <div class="container">
+        <div class="reveal-elem">
+          <span class="badge-label">Buku Tamu</span>
+          <h2 class="section-title">Ucapan & Do'a</h2>
+          <div class="section-divider-ornament">
+            <span></span><svg viewBox="0 0 30 30" fill="none"><polygon points="15,2 28,28 2,28" stroke="#d4af37" stroke-width="1.5"/><circle cx="15" cy="15" r="5" stroke="#d4af37" stroke-width="1"/></svg><span></span>
+          </div>
+          <p class="section-desc">Sampaikan ucapan dan do'a Anda untuk keberhasilan acara ini</p>
+        </div>
+
+        <!-- Form Guestbook -->
+        <form class="guestbook-form reveal-elem" id="guestbook-form" data-delay="0.1" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="gb-name">Nama Anda</label>
+              <input type="text" id="gb-name" placeholder="Mis. Bapak Ahmad Ridwan" required maxlength="60" autocomplete="name"/>
+            </div>
+            <div class="form-group">
+              <label for="gb-from">Dari</label>
+              <input type="text" id="gb-from" placeholder="Mis. RT 03 Pangkelembun" maxlength="60"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="gb-msg">Pesan / Do'a</label>
+            <textarea id="gb-msg" rows="3" placeholder="Tulis do'a dan ucapan Anda di sini..." required maxlength="300"></textarea>
+          </div>
+          <button type="submit" class="btn-submit" id="gb-submit">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Kirim Ucapan
+          </button>
+        </form>
+
+        <!-- Messages list -->
+        <div class="guestbook-list" id="guestbook-list"></div>
+      </div>
+    </section>
+
+    <!-- ===================== -->
+    <!--   CLOSING / FOOTER    -->
+    <!-- ===================== -->
+    <footer class="closing-section" id="section-closing">
+      <div class="closing-geo-pattern"></div>
+      <div class="container">
+        <div class="reveal-elem">
+          <p class="closing-arabic" lang="ar">وَفِي ذَٰلِكَ فَلْيَتَنَافَسِ الْمُتَنَافِسُونَ</p>
+          <p class="closing-quran-ref">QS. Al-Muthaffifin: 26</p>
+        </div>
+
+        <div class="closing-card reveal-elem" data-delay="0.1">
+          <div class="closing-mosque-icon">
+            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="40" cy="30" rx="20" ry="20" fill="rgba(212,175,55,0.2)" stroke="#d4af37" stroke-width="1"/>
+              <rect x="20" y="30" width="40" height="40" fill="rgba(212,175,55,0.1)" stroke="#d4af37" stroke-width="1"/>
+              <rect x="8" y="15" width="10" height="55" fill="rgba(212,175,55,0.1)" stroke="#d4af37" stroke-width="1"/>
+              <ellipse cx="13" cy="12" rx="6" ry="8" fill="rgba(212,175,55,0.15)" stroke="#d4af37" stroke-width="1"/>
+              <polygon points="13,2 16,12 10,12" fill="#d4af37"/>
+              <rect x="62" y="15" width="10" height="55" fill="rgba(212,175,55,0.1)" stroke="#d4af37" stroke-width="1"/>
+              <ellipse cx="67" cy="12" rx="6" ry="8" fill="rgba(212,175,55,0.15)" stroke="#d4af37" stroke-width="1"/>
+              <polygon points="67,2 70,12 64,12" fill="#d4af37"/>
+            </svg>
+          </div>
+          <h3 class="closing-title">Salam Hormat dari Panitia PHBI</h3>
+          <h4 class="closing-org">Desa Pangkelembun</h4>
+          <p class="closing-msg">
+            Merupakan kehormatan yang besar bagi kami apabila Bapak/Ibu/Sdr berkenan hadir 
+            dalam majelis yang mulia ini. Kehadiran Anda adalah semangat dan berkah tersendiri bagi 
+            keluarga besar masyarakat Pangkelembun.
+          </p>
+          <p class="closing-doa" lang="ar">جَزَاكُمُ اللَّهُ خَيْرًا</p>
+          <p class="closing-doa-trans">Semoga Allah membalas kebaikan Anda dengan yang terbaik</p>
+        </div>
+
+        <!-- Share buttons -->
+        <div class="share-section reveal-elem" data-delay="0.2">
+          <p class="share-label">Bagikan Undangan Ini</p>
+          <div class="share-buttons">
+            <button class="btn-share btn-wa" id="btn-share-wa" aria-label="Bagikan ke WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </button>
+            <button class="btn-share btn-copy" id="btn-copy" aria-label="Salin tautan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+              Salin Tautan
+            </button>
+          </div>
+        </div>
+
+        <!-- Footer bottom -->
+        <div class="footer-bottom reveal-elem" data-delay="0.3">
+          <p class="footer-arabic" lang="ar">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ</p>
+          <p class="footer-copy">© 2026 PHBI Desa Pangkelembun • Tabalong, Kalimantan Selatan</p>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
